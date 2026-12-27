@@ -5,6 +5,12 @@ baseurl: ""
 github_username: Toki-Franzo
 markdown: kramdown
 permalink: pretty
+defaults:
+  - scope:
+      path: ""
+      type: pages
+    values:
+      layout: default
 exclude:
   - README.md
   - Gemfile

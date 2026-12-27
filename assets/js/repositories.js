@@ -65,7 +65,8 @@
     card.className = "repo-card";
 
     const heading = document.createElement("h3");
-    heading.append(createExternalLink(repository.name, repository.html_url));
+    const sourceLink = createExternalLink(repository.name, repository.html_url);
+    if (sourceLink) heading.append(sourceLink);
     card.append(heading);
 
     const description = document.createElement("p");
@@ -92,18 +93,30 @@
 
     const links = document.createElement("div");
     links.className = "repo-links";
-    if (repository.homepage) {
-      links.append(createExternalLink("Live site", repository.homepage));
+    const homepageLink = createExternalLink("Live site", repository.homepage);
+    if (homepageLink) links.append(homepageLink);
+    if (sourceLink) {
+      const sourceLinkCopy = createExternalLink("Source code", repository.html_url);
+      if (sourceLinkCopy) links.append(sourceLinkCopy);
     }
-    links.append(createExternalLink("Source code", repository.html_url));
     card.append(links);
 
     return card;
   }
 
   function createExternalLink(label, url) {
+    let destination;
+    try {
+      destination = new URL(url);
+    } catch {
+      return null;
+    }
+    if (destination.protocol !== "http:" && destination.protocol !== "https:") {
+      return null;
+    }
+
     const link = document.createElement("a");
-    link.href = url;
+    link.href = destination.href;
     link.textContent = label;
     link.target = "_blank";
     link.rel = "noopener noreferrer";

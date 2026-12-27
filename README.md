@@ -4,10 +4,10 @@ A Jekyll-powered GitHub Pages site that automatically lists public repositories 
 
 ## Local development
 
-Install Ruby, Bundler, and Jekyll, then run:
+Install Jekyll, then run:
 
 ```sh
-bundle exec jekyll serve
+jekyll serve
 ```
 
 ## Publishing
@@ -18,4 +18,4 @@ The repository catalog includes public repositories, including forks and this si
 
 ## Adding project write-ups
 
-Add Markdown pages under `projects/` with front matter and they will be published as normal pages. The repository catalog itself does not require manual entries.
+Add Markdown pages under `projects/` with front matter such as `title` and `description`. Jekyll applies the shared `default` layout automatically. The repository catalog itself does not require manual entries.
