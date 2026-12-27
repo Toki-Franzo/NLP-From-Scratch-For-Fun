@@ -1,0 +1,171 @@
+---
+---
+$ink: #192334;
+$muted: #596579;
+$paper: #f6f7fb;
+$accent: #5d4de0;
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  color: $ink;
+  background: $paper;
+  font: 16px/1.6 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+a {
+  color: $accent;
+}
+
+a:focus-visible {
+  outline: 3px solid #f2a93b;
+  outline-offset: 3px;
+}
+
+.wrapper {
+  width: min(100% - 2rem, 1080px);
+  margin-inline: auto;
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+}
+
+.skip-link:focus {
+  left: 1rem;
+  top: 1rem;
+  z-index: 2;
+  padding: 0.5rem 0.75rem;
+  background: white;
+}
+
+.site-header {
+  border-bottom: 1px solid #dfe3ec;
+  background: white;
+}
+
+.header-content {
+  min-height: 4.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.site-title {
+  color: $ink;
+  font-weight: 750;
+  text-decoration: none;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+nav a {
+  text-decoration: none;
+}
+
+.page-content {
+  min-height: calc(100vh - 9rem);
+  padding-block: clamp(2rem, 6vw, 5rem);
+}
+
+.hero {
+  max-width: 720px;
+  margin-bottom: 3rem;
+}
+
+.hero h1 {
+  margin: 0 0 0.75rem;
+  font-size: clamp(2.25rem, 6vw, 4rem);
+  line-height: 1.1;
+  letter-spacing: -0.04em;
+}
+
+.hero p,
+.page-intro {
+  color: $muted;
+  font-size: 1.125rem;
+}
+
+.section-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+  margin-bottom: 1rem;
+}
+
+.section-heading h2 {
+  margin: 0;
+}
+
+.repo-status {
+  color: $muted;
+}
+
+.repo-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+  gap: 1rem;
+}
+
+.repo-card {
+  display: flex;
+  flex-direction: column;
+  min-height: 190px;
+  padding: 1.25rem;
+  border: 1px solid #dfe3ec;
+  border-radius: 0.8rem;
+  background: white;
+}
+
+.repo-card h3 {
+  margin: 0 0 0.5rem;
+  font-size: 1.2rem;
+  overflow-wrap: anywhere;
+}
+
+.repo-card p {
+  margin: 0;
+}
+
+.repo-description {
+  color: $muted;
+  flex: 1;
+}
+
+.repo-meta {
+  margin-top: 1rem !important;
+  color: $muted;
+  font-size: 0.875rem;
+}
+
+.repo-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 0.75rem;
+  font-size: 0.9rem;
+}
+
+.board-link {
+  display: inline-block;
+  margin-top: 0.5rem;
+  font-weight: 650;
+}
+
+.site-footer {
+  padding-block: 1.25rem;
+  border-top: 1px solid #dfe3ec;
+  color: $muted;
+  font-size: 0.9rem;
+}

@@ -1,0 +1,11 @@
+title: Toki-Franzo | Projects
+description: Slow down and enjoy development.
+url: https://toki-franzo.github.io
+baseurl: ""
+github_username: Toki-Franzo
+markdown: kramdown
+permalink: pretty
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock

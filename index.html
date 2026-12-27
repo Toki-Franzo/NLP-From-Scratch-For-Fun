@@ -1,0 +1,18 @@
+---
+layout: default
+title: Home
+---
+<section class="hero">
+  <p>Slow down and enjoy development.</p>
+  <h1>Projects, experiments, and things made for fun.</h1>
+  <p>This portfolio discovers public repositories directly from GitHub, so new projects appear without maintaining a separate list.</p>
+  <a class="board-link" href="https://github.com/users/Toki-Franzo/projects/1">Explore the NLP From Scratch For Fun project board →</a>
+</section>
+<section data-repository-list data-username="{{ site.github_username | escape }}" aria-labelledby="repository-heading">
+  <div class="section-heading">
+    <h2 id="repository-heading">Public repositories</h2>
+    <p class="repo-status" data-repository-status role="status" aria-live="polite">Loading repositories…</p>
+  </div>
+  <div class="repo-list" data-repository-results></div>
+</section>
+<script defer src="{{ '/assets/js/repositories.js' | relative_url }}"></script>

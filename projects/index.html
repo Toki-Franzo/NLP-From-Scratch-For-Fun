@@ -1,0 +1,13 @@
+---
+layout: default
+title: Projects
+---
+<h1>Projects</h1>
+<p class="page-intro">A live catalog of public repositories owned by {{ site.github_username | escape }}. Add repositories on GitHub and they will appear here automatically.</p>
+<section data-repository-list data-username="{{ site.github_username | escape }}" aria-label="Public repositories">
+  <div class="section-heading">
+    <p class="repo-status" data-repository-status role="status" aria-live="polite">Loading repositories…</p>
+  </div>
+  <div class="repo-list" data-repository-results></div>
+</section>
+<script defer src="{{ '/assets/js/repositories.js' | relative_url }}"></script>
